@@ -11,8 +11,14 @@ repo_url = "https://github.com/anjajar/technicalwriter_portfolio"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
+  { "Home" = "index.md" },
+  { "Samples" = [
+    "samples/index.md",
+    { "API reference" = "samples/api-reference.md" },
+    { "Installation guide" = "samples/install-guide.md" },
+    { "Before/after rewrite" = "samples/before-after.md" },
+  ] },
+  { "About" = "about.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
@@ -24,33 +30,13 @@ nav = [
 # favicon = "images/favicon.png"
 language = "en"
 features = [
-  "announce.dismiss",
-  # "content.action.edit",
-  # "content.action.view",
-  "content.code.annotate",
-  "content.code.copy",
-  "content.code.select",
-  "content.footnote.tooltips",
-  "content.tabs.link",
-  "content.tooltips",
-  # "header.autohide",
-  # "navigation.expand",
-  "navigation.footer",
-  "navigation.indexes",
-  "navigation.instant",
-  "navigation.instant.prefetch",
-  # "navigation.instant.progress",
-  "navigation.path",
-  # "navigation.prune",
+  "navigation.tabs",
   "navigation.sections",
-  # "navigation.tabs",
-  # "navigation.tabs.sticky",
+  "navigation.indexes",
   "navigation.top",
-  "navigation.tracking",
-  "search.highlight",
-  # "toc.follow",
-  # "toc.integrate",
+  "content.code.copy",
 ]
+
 
 # logo = "assets/logo.png"
 
