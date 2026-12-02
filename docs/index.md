@@ -16,25 +16,24 @@ I write [documentation type, e.g. "developer and administrator documentation"] f
 
 <div class="grid cards" markdown>
 
--   **[API reference](samples/api-reference.md)**
+-   **[Brister fysisk vägledning biblioteket](samples/bibliotek.md)**
 
     ---
 
-    REST API reference and getting-started tutorial for [project].
-    *OpenAPI · Markdown · Zensical*
+    utvärdering för ingen hittade någonting
 
--   **[Installation guide](samples/install-guide.md)**
+-   **[Grafisk profil för GDK-programmet](samples/gdk-profil.md)**
 
     ---
 
     Task-based install and configuration guide for [product].
     *Markdown · Mermaid*
 
--   **[Before/after rewrite](samples/before-after.md)**
+-   **[Examensarbete](samples/exjobb.md)**
 
     ---
 
-    Rewrite of an existing [README/guide] with notes on what changed and why.
+    Undersökte om man ai lär sig språk bättre om man lär den på samma sätt som ett barn.
 
 </div>
 
@@ -44,12 +43,11 @@ I write [documentation type, e.g. "developer and administrator documentation"] f
 
 | Area | Tools |
 |------|-------|
-| Authoring | Markdown, AsciiDoc, reStructuredText |
-| Docs-as-code | Git, GitHub Actions, Zensical / MkDocs |
-| API docs | OpenAPI, Postman |
-| Diagrams | Mermaid, draw.io |
-| Style & quality | Microsoft Writing Style Guide, Vale |
+| Authoring & code | Markdown, html, python |
+| Human Factors, UI/UX Design |
+| ai  | blowtorch|
+| Adobe suite | 
 
 ## Languages
 
-Swedish (native) · English (professional working proficiency)
+Swedish (native) · English (professional working proficiency) - Russian (native)
