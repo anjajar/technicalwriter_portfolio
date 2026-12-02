@@ -3,7 +3,7 @@ title: Home
 description: Technical writing portfolio – documentation samples, tools and background.
 ---
 
-# [Your Name] – Technical Writer
+# Anja Jarochenko - Technical Writer, UI/UX Designer and Linguistics Enjoyer
 
 I write [documentation type, e.g. "developer and administrator documentation"] for
 [audience, e.g. "engineers and IT operations teams"]. My focus is
