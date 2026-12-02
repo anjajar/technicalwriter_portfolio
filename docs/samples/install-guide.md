@@ -15,50 +15,12 @@ description: Task-based installation guide for [product].
     | **My role** | [e.g. Sole author; reviewed by two developers] |
     | **Context** | [e.g. Course project / open-source contribution / sanitized internship work] |
 
-[:material-file-pdf-box: Download as PDF](../files/install-guide.pdf){ .md-button }
+<!-- Paths are relative to this .md file; Zensical rewrites them for the built page. -->
+<iframe src="../files/Digital_infrastruktur_SIV-SIB.pdf#view=FitH" title="Digital_infrastruktur_SIV-SIB.pdf"
+        width="100%" loading="lazy"
+        style="height: 80vh; border: 1px solid var(--md-default-fg-color--lightest);"></iframe>
 
----
-
-<!-- ===== The sample itself starts here ===== -->
-
-## Before you begin
-
-You need:
-
-- [Requirement 1]
-- [Requirement 2]
-
-## Overview
-
-```mermaid
-flowchart LR
-    A[Install packages] --> B[Configure] --> C[Start service] --> D[Verify]
-```
-
-## Install the packages
-
-1. [Step]
-
-    ```bash
-    sudo dnf install [package]
-    ```
-
-2. [Step]
-
-## Configure [component]
-
-[Short explanation of why this step matters.]
-
-## Verify the installation
-
-[How the reader knows it worked.]
-
-## Troubleshooting
-
-??? question "[Symptom, e.g. Service fails to start]"
-    [Cause and fix.]
-
-<!-- ===== The sample itself ends here ===== -->
+[:material-file-pdf-box: Download as PDF](../files/Digital_infrastruktur_SIV-SIB.pdf){ .md-button }
 
 ---
 
